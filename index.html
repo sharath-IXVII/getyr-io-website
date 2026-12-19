@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GetYr_io — Get Your Roots</title>
+<meta name="description" content="GetYr_io (Get Your Roots): free education, useful apps, AI and electronics innovation, built by an independent founder in India.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f9ff; --white:#fff; --soft:#eaf2ff; --soft2:#dbe8ff; --line:#dfe7f3;
+  --ink:#0d1321; --text:#26324a; --muted:#5d6b85;
+  --blue:#1463f3; --blue2:#4a94ff; --deep:#0b3fae;
+  --green:#0f9d63; --amber:#b86e00; --violet:#5b4fd6;
+  --shadow:0 1px 2px rgba(16,40,90,.05),0 8px 28px rgba(16,40,90,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;color:var(--ink);line-height:1.15;letter-spacing:-.02em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:36px;width:auto}
+.brand .wm{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:21px;color:var(--ink);letter-spacing:-.02em}
+.brand .wm b{color:var(--blue)}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--blue)}
+.navcta{background:var(--ink);color:#fff;padding:9px 16px;border-radius:9px;font-size:14px;font-weight:600}
+@media(max-width:860px){.links{display:none}}
+
+/* hero */
+.hero{padding:90px 0 80px;background:radial-gradient(900px 420px at 85% -10%,#d6e6ff 0%,transparent 65%),radial-gradient(700px 380px at -10% 110%,#e3eeff 0%,transparent 60%),var(--white);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.heroart{display:none}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--deep);border:1px solid var(--soft2);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:22px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block}
+.hero h1{font-size:clamp(38px,6vw,66px);font-weight:800}
+.hero h1 span{color:var(--blue)}
+.hero p{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:580px;margin:22px 0 32px}
+.btn{display:inline-block;padding:13px 22px;border-radius:11px;font-weight:600;font-size:15px;margin:0 10px 10px 0;transition:.15s}
+.btn.p{background:var(--blue);color:#fff;box-shadow:0 6px 18px rgba(20,99,243,.28)}
+.btn.p:hover{background:var(--deep)}
+.btn.s{background:var(--white);border:1px solid var(--line);color:var(--ink)}
+.btn.s:hover{border-color:var(--blue2)}
+.heroart{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:40px;box-shadow:var(--shadow);text-align:center}
+.heroart img{width:70%;margin:0 auto 18px}
+.heroart .wm{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:34px;color:var(--ink)}
+.heroart .wm b{color:var(--blue)}
+.heroart small{display:block;color:var(--muted);letter-spacing:.18em;text-transform:uppercase;font-size:12px;margin-top:4px}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:34px}
+.stats div b{display:block;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:26px;color:var(--ink)}
+.stats div span{font-size:14px;color:var(--muted)}
+
+/* sections */
+section{padding:88px 0}
+section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--blue);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+h2{font-size:clamp(30px,4.2vw,44px);font-weight:800;margin-bottom:14px}
+.lead{color:var(--muted);max-width:680px;font-size:18px;margin-bottom:44px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow);transition:.2s;display:block}
+a.card:hover,.card.hov:hover{transform:translateY(-3px);border-color:var(--soft2)}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--blue)}
+.ico svg{width:26px;height:26px}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;margin-bottom:14px}
+.b-live{background:#e3f6ee;color:var(--green)}
+.b-test{background:var(--soft);color:var(--deep)}
+.b-dev{background:#fff3e0;color:var(--amber)}
+.b-pat{background:#eeecff;color:var(--violet)}
+.more{display:inline-block;margin-top:14px;color:var(--blue);font-weight:600;font-size:15px}
+
+/* product feature rows */
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:40px;box-shadow:var(--shadow);margin-bottom:26px}
+.prod.rev .media{order:-1}
+@media(max-width:900px){.prod{grid-template-columns:1fr;padding:26px}.prod.rev .media{order:0}}
+.phead{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.phead img{width:56px;height:56px;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.phead h3{font-size:26px}
+.phead small{display:block;color:var(--muted);font-size:14px;font-weight:500;font-family:Inter}
+.prod p{color:var(--muted)}
+.feat{list-style:none;margin:18px 0 0}
+.feat li{position:relative;padding-left:26px;margin:9px 0;font-size:15px}
+.feat li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%231463f3' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.media{background:linear-gradient(160deg,var(--soft),#f7faff);border-radius:16px;padding:18px;border:1px solid var(--soft2)}
+.media img{border-radius:10px;box-shadow:0 4px 14px rgba(16,40,90,.12)}
+.phones{display:flex;gap:12px;justify-content:center}
+.phones img{width:31%}
+.stack{display:grid;gap:12px}
+.partner{margin-top:16px;font-size:14px;background:var(--soft);border-radius:10px;padding:10px 14px;color:var(--deep)}
+.disc{font-size:13px;color:var(--muted);margin-top:12px;font-style:italic}
+
+/* innovation */
+.lock{display:flex;gap:14px;align-items:flex-start;margin-top:26px;background:var(--white);border:1px dashed #b9cbea;padding:18px 20px;border-radius:14px;color:var(--muted);font-size:15px}
+.lock svg{flex:none;width:22px;height:22px;color:var(--blue);margin-top:2px}
+
+/* founder */
+.founder{display:grid;grid-template-columns:.8fr 1.4fr;gap:54px;align-items:center}
+@media(max-width:860px){.founder{grid-template-columns:1fr}}
+.fbox{aspect-ratio:1;border-radius:24px;background:linear-gradient(150deg,var(--soft),var(--white));border:1px solid var(--soft2);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+.fbox img{width:58%}
+.quote{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:22px;font-weight:600;color:var(--ink);margin:18px 0;border-left:4px solid var(--blue);padding-left:18px}
+
+/* cta + footer */
+.cta{background:linear-gradient(135deg,#0b3fae,#1463f3 60%,#4a94ff);border-radius:26px;padding:60px 30px;text-align:center;color:#e8f0ff}
+.cta h2{color:#fff}
+.cta p{max-width:560px;margin:0 auto 28px;color:#d6e4ff}
+.cta .btn.p{background:#fff;color:var(--deep);box-shadow:none}
+.cta .btn.s{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+footer{padding:34px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line);background:var(--white)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer .brand img{height:28px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#" class="brand"><img src="logo.svg" alt="GetYr_io logo"><span class="wm">GetYr<b>_io</b></span></a>
+  <div class="links"><a href="#learn">Learn</a><a href="#apps">Apps</a><a href="#ai">AI</a><a href="#innovation">Innovation</a><a href="#founder">Founder</a></div>
+  <a href="#contact" class="navcta">Contact</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="pill"><i></i>GetYr_io · Get Your Roots</div>
+    <h1>Better tools and learning, <span>free for everyone.</span></h1>
+    <p>GetYr_io is an independent Indian brand building free education, useful apps, AI voice agents and new electronics, so people get better services than they'd usually pay for, without paying.</p>
+    <a href="#apps" class="btn p">Explore our work</a><a href="#contact" class="btn s">Get in touch</a>
+    <div class="stats">
+      <div><b>2</b><span>YouTube channels</span></div>
+      <div><b>4</b><span>Apps &amp; platforms</span></div>
+      <div><b>3</b><span>Hardware innovations</span></div>
+      <div><b>1</b><span>Founder</span></div>
+    </div>
+  </div>
+  <div class="heroart"><img src="logo.svg" alt=""><div class="wm">GetYr<b>_io</b></div><small>Get Your Roots</small></div>
+</div></header>
+
+<section id="learn"><div class="wrap">
+  <div class="eyebrow">Learn</div>
+  <h2>Two channels. Free lessons for every student.</h2>
+  <p class="lead">Automated YouTube channels that publish clear, well-made lessons on a steady schedule.</p>
+  <div class="grid">
+    <a class="card" href="https://www.youtube.com/@GetYr_ECE" target="_blank" rel="noopener">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12h3l2-6 4 12 3-9 2 3h6"/></svg></div>
+      <h3>GetYr ECE</h3><p>Electronics and communication engineering: circuits, filters, signals and embedded systems, explained step by step.</p><span class="more">@GetYr_ECE →</span></a>
+    <div class="card">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="m9 12 2 2 4-4" stroke-linecap="round"/></svg></div>
+      <h3>GetYr Cyber Security</h3><p>Practical security for learners at every level, from the fundamentals to real-world defence.</p></div>
+  </div>
+</div></section>
+
+<section id="apps" class="alt"><div class="wrap">
+  <div class="eyebrow">Apps &amp; platforms</div>
+  <h2>Software people use every day.</h2>
+  <p class="lead">Designed, built and shipped independently, for web and Android.</p>
+
+  <div class="prod">
+    <div>
+      <span class="badge b-test">In testing · Google Play soon</span>
+      <div class="phead"><img src="img/fittarc.png" alt="FittArc icon"><div><h3>FittArc</h3><small>Your daily fitness arc</small></div></div>
+      <p>An all-in-one Android fitness app for young people in India. Home workouts, steps and runs, food, water, a day planner and wake-up alarms come together in one simple daily streak. You don't need a gym or a smartwatch. Available in English, Hindi and Kannada.</p>
+      <ul class="feat">
+        <li>Camera rep counting for home workouts and 30-day challenges</li>
+        <li>An alarm you can't snooze: stop it with a workout, a puzzle or a memory game</li>
+        <li>Snap your plate to see calories and protein for Indian meals</li>
+        <li>Streaks, XP, badges, and daily and weekly reports</li>
+        <li>Clubs, friends, team streaks and festival themes</li>
+      </ul>
+      <a class="more" href="https://fittarc.in" target="_blank" rel="noopener">Visit fittarc.in →</a>
+    </div>
+    <div class="media phones">
+      <img src="img/phone-1-today.jpg" alt="FittArc Today screen">
+      <img src="img/phone-4-workouts.jpg" alt="FittArc Workouts screen">
+      <img src="img/phone-8-diet.jpg" alt="FittArc Diet screen">
+    </div>
+  </div>
+
+  <div class="prod rev">
+    <div>
+      <span class="badge b-live">Live on the web</span> <span class="badge b-test">Android in closed testing</span>
+      <div class="phead"><img src="img/tc-icon.png" alt="Trading Canvas icon"><div><h3>Trading Canvas</h3><small>Free pro charts, paper trading and trader communities</small></div></div>
+      <p>A free charting and paper-trading platform for beginner and student traders in India. Practise with professional charts and no subscription, and never risk real money. It covers gold, silver, forex and more than 540 crypto pairs.</p>
+      <ul class="feat">
+        <li>Fast pro charts on every timeframe, with smooth scrolling through history</li>
+        <li>A $100,000 practice account with market, limit and stop orders, stop-loss and take-profit</li>
+        <li>50+ drawing tools and indicators, plus multi-chart layouts</li>
+        <li>A Script Editor to write, run and share your own indicators</li>
+        <li>Trader communities: share chart ideas, follow traders and join groups</li>
+      </ul>
+      <a class="more" href="https://trading-canvas.onrender.com" target="_blank" rel="noopener">Open Trading Canvas →</a>
+      <p class="disc">For educational purposes only. Not investment advice.</p>
+    </div>
+    <div class="media"><img src="img/tc-feature.jpg" alt="Trading Canvas feature banner"></div>
+  </div>
+
+  <div class="grid">
+    <div class="card hov">
+      <span class="badge b-dev">Built · in testing</span>
+      <div class="phead"><img src="img/pph-icon.png" alt="Plug &amp; Play House icon"><div><h3>Plug &amp; Play House</h3><small>Electronics parts, plugged in and ready to play</small></div></div>
+      <p>An electronics shop app where students, hobbyists and makers browse and order components, modules and tools from their phone. It comes as an Android app and a website, and has a learning section that explains each part.</p>
+      <ul class="feat">
+        <li>A parts catalogue with search, deals and an "Under ₹X" budget section</li>
+        <li>UPI or cash on delivery, coupons and order tracking</li>
+        <li>Learn what every part does before you buy it</li>
+      </ul>
+      <div class="partner">Built by GetYr_io with <b>S R Techtronics</b> as the service vendor.</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+  <div class="prod">
+    <div>
+      <div class="eyebrow">AI</div>
+      <span class="badge b-live">Working prototype · live demo</span>
+      <div class="phead"><div class="ico" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><div><h3>Sahaaya AI</h3><small>A voice agent that answers every customer in their own language</small></div></div>
+      <p>Sahaaya AI answers customer calls like a real person. It speaks English, Kannada, Hindi and Telugu, and handles mixed speech like Kanglish and Hinglish. It books slots, takes orders, fixes KYC issues and raises tickets. It's built for repair shops, kirana stores, clinics and salons, up to companies with their own dashboards.</p>
+      <ul class="feat">
+        <li>Set it up by talking: describe your business and it configures itself</li>
+        <li>Natural, warm calls in many Indian languages</li>
+        <li>Takes real actions: bookings, orders with exact totals, and status updates</li>
+        <li>Connects to an existing dashboard or a Google Sheet</li>
+        <li>Privacy built in: callers only ever see their own records</li>
+      </ul>
+      <a class="more" href="https://sahaaya-ai-ajyy.onrender.com" target="_blank" rel="noopener">Try the live demo →</a>
+    </div>
+    <div class="media stack">
+      <img src="img/sahaaya-7-setup-by-talking.jpg" alt="Owner setting up Sahaaya AI by talking">
+      <img src="img/sahaaya-8-demo-call-booking-on-dashboard.jpg" alt="A call creating a booking on the dashboard">
+    </div>
+  </div>
+</div></section>
+
+<section id="innovation" class="alt"><div class="wrap">
+  <div class="eyebrow">Innovation lab</div>
+  <h2>Electronics that solve real problems.</h2>
+  <p class="lead">Original hardware made to be low-cost and useful in India. Full details will be shared once the patents are in place.</p>
+  <div class="grid">
+    <div class="card hov">
+      <span class="badge b-pat">Patent filing in progress</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+      <h3>NutriGuard</h3><p>A portable food-safety kit that helps families, vendors and food inspectors check common foods for adulteration in minutes, without waiting days for lab results.</p></div>
+    <div class="card hov">
+      <span class="badge b-pat">Patent filing in progress</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+      <h3>JalGuard</h3><p>A system that spots water-pipeline leaks early and sends alerts, so utilities and maintenance crews save treated water and find problems faster.</p></div>
+    <div class="card hov">
+      <span class="badge b-pat">Patent applied</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+      <h3>Wireless Digital Kits</h3><p>Details will be shared after the patent process.</p></div>
+  </div>
+  <div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>We protect our ideas, so product designs and specifications stay private until the patents are in place. More products are in the pipeline.</span></div>
+</div></section>
+
+<section id="founder"><div class="wrap founder">
+  <div class="fbox"><img src="logo.svg" alt=""></div>
+  <div>
+    <div class="eyebrow">The founder</div>
+    <h2>One founder. Many roots.</h2>
+    <p class="quote">The best things should be open to everyone, not just people who can pay for them.</p>
+    <p style="color:var(--muted);font-size:17px">GetYr_io has no big team. One founder runs everything, from automating the YouTube channels and building the apps to designing the hardware, working on AI and preparing the patents. Every product here is designed, built and shipped independently, with trusted vendors like S R Techtronics helping where it counts.</p>
+  </div>
+</div></section>
+
+<section id="contact" style="padding-top:20px"><div class="wrap">
+  <div class="cta">
+    <h2>Let's build something together.</h2>
+    <p>Interested in our apps, channels or innovations, or want to collaborate? We'd love to hear from you.</p>
+    <a href="mailto:hello@getyr.io" class="btn p">Contact GetYr_io</a><a href="https://www.youtube.com/@GetYr_ECE" target="_blank" rel="noopener" class="btn s">Watch on YouTube</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a href="#" class="brand"><img src="logo.svg" alt="GetYr_io"><span class="wm" style="font-size:17px">GetYr<b>_io</b></span></a>
+  <span>© 2026 GetYr_io · Get Your Roots · Made in India</span>
+</div></footer>
+</body>
+</html>
